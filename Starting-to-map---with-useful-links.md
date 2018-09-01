@@ -5,6 +5,28 @@ As good as it is, it didn't cover everything. For example it didn't say much abo
 
 As you saw in 2Bit tutorials, map rules and overall behaviour is made through "maps/your-mapname.script" file. Those tutorials explained their scripts for few things and to understand basics, but if you want to make own things, you will need a good [scripting documentation for Wolf:ET](http://games.chruker.dk/enemy_territory/scripting_reference.php).
 
+***
 
-Another useful links will be writen in short:
-- [GtkRadiant official website with latest versions](http://icculus.org/gtkradiant/)
+
+## Links overview
+### Radiant, tutorials and documentations
+* [GtkRadiant official website with latest versions](http://icculus.org/gtkradiant/)
+  * [NetRadiant, optional replacement for GtkRadiant](https://github.com/Garux/netradiant-custom/releases/tag/20171017)
+    * NetRadiant files for Wolf:ET -coming-
+* [2Bit tutorials for begineers](http://www.pythononline.co.uk/et/tutorial.htm)
+* [Q3map2 shaders documentation](http://q3map2.robotrenegade.com/docs/shader_manual/contents.html)
+* [Scripting Reference, Mapping sizes, Entitylist and more](http://games.chruker.dk/enemy_territory/)
+* [Terrain tutorial - manual brushwork, textures, shaders...](http://www.simonoc.com/pages/articles.htm)
+* [Errors and Warnings documentation](https://ws.q3df.org/level_design/errors/)
+* [SplashDamage mapping wiki](http://wiki.splashdamage.com/index.php/Wolfenstein:_Enemy_Territory)
+* [Tutorials in German language](http://www.haradirki.de/tutor/index.htm)
+* [Tutorials in French langauge](http://easymapping.free.fr/html/)
+* [PazurMapping tips & tricks](http://pazurmapping.com/tipsnew.htm)
+* [RTCW and few Wolf:ET tutorials](https://www.surfacegroup.org/tutorials/)
+* [Quake 3 tutorials, some things might NOT work in Wolf:ET](http://ws.q3df.org/level_design/)
+
+### Tools, prefabs, textures, custom assets etc.
+* [Wolffiles - tons of useful files](https://wolffiles.de/)
+* [UJE Clan - many useful downloads, Tank/Truck prefab generator](http://www.ujeclan.com/)
+* [EasyGen - simple terrain generator](http://www.webalice.it/bancala/files_easygen.htm)
+* [Aciz extra assets](https://github.com/Aciz/ET-extra-assets)
