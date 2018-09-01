@@ -1,4 +1,3 @@
-# Indroduction
 Welcome to The WolfTeams wiki articles about mapping, scripting and more for Wolfenstein Enemy Territory.
 These Wiki articles are made of uselful links, and another tutorials made by people from TWT. It will include:
 - basic knowledge about .pk3 files and their structure,
