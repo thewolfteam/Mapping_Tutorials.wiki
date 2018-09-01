@@ -10,4 +10,4 @@ These Wiki articles are made of uselful links, and another tutorials made by peo
 ***
 
 - Setting up GtkRadiant for Wolf:ET
-- [Starting to map - with useful links](https://github.com/thewolfteam/Mapping_Tutorials/wiki/Starting-to-map---with-useful-link)
+- [Starting to map - with useful links](https://github.com/thewolfteam/Mapping_Tutorials/wiki/Starting-to-map---with-useful-links)
