@@ -30,3 +30,4 @@ If you wonder what that is, qc stands for quake control .
 this file controls what image goes to what part and paths to where these is.
 also path to where model should be.
 so then we do this:
+![](https://github.com/thewolfteam/Mapping_Tutorials/blob/master/milkshapetogame/tut2.png)
