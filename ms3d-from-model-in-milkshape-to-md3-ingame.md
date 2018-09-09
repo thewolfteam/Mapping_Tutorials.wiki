@@ -24,3 +24,9 @@ but luckily in Milkshape we have the group function and as you see we can have s
 I've made an lamp model here wich I will put in game:
 
 ![](https://github.com/thewolfteam/Mapping_Tutorials/blob/master/milkshapetogame/tut1.png)
+
+so the first thing we need todo is to create a .qc file.
+If you wonder what that is, qc stands for quake control .
+this file controls what image goes to what part and paths to where these is.
+also path to where model should be.
+so then we do this:
