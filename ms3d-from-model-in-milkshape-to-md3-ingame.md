@@ -1,6 +1,6 @@
-# STILL UNDER CONSTRUCTION
 
-This tutorial assume that you have knowledge of creating models in milkshape.
+
+# This tutorial assume that you have knowledge of creating models in milkshape.
 
 so we start by opening up milkshape and loading your model.
 Now there are a few limits to md3 that you should know about:
@@ -81,3 +81,10 @@ but for best result I suggest making a shader.
 when you're ready save the file, and then its time to create our md3.
 we go:
 ![](https://github.com/thewolfteam/Mapping_Tutorials/blob/master/milkshapetogame/tut4.png)
+
+export to where you have your qc file and with the same name as qc file.
+you now have a md3.
+last thing todo is to put it where it belongs in your etmain folder under folder models/mapobjects/yourfolder.
+
+hope you can use this tutorial, if you need any changes please make a ticket and we will try to fix it to your likings.
+happy md3ing 
