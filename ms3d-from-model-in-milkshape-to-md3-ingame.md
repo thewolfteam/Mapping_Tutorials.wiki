@@ -23,3 +23,4 @@ but luckily in Milkshape we have the group function and as you see we can have s
 
 I've made an lamp model here wich I will put in game:
 
+![](https://github.com/thewolfteam/Mapping_Tutorials/blob/master/milkshapetogame/tut1.png)
