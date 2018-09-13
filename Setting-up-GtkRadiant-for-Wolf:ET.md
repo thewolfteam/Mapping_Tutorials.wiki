@@ -1,6 +1,6 @@
 # UNDER CONSTRUCTION!
 
-This tutorial is made for never GtkRadiant wich dont have an installer.
+This tutorial is made for newer GtkRadiant wich dont have an installer.
 
 first info:
 GtkRadiant is the official level design toolchain for games powered by id Tech engines from id Software, and is maintained by a community of volunteers. GtkRadiant is powered by the GTK+ Project and released under a GPL license.
