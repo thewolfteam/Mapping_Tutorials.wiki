@@ -26,6 +26,7 @@ As you saw in 2Bit tutorials, map rules and overall behaviour is made through "m
 * [PazurMapping tips & tricks (f.e. lighting examples)](http://pazurmapping.com/tipsnew.htm)
 * [RTCW and few Wolf:ET tutorials](https://www.surfacegroup.org/tutorials/)
 * [Quake 3 tutorials, some things might NOT work in Wolf:ET](http://ws.q3df.org/level_design/)
+* [Exporting models from W:ET](https://donnikitos.com/export-models-from-wolfenstein-enemy-territory/)
 
 ### Additional Tools
 * [Notepad++ - nice text editor for script and code](https://notepad-plus-plus.org/)
