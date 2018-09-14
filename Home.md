@@ -49,7 +49,7 @@ These Wiki articles are made of uselful links, and another tutorials made by peo
 - [Landmines - as traps, mapborders, etc](https://github.com/thewolfteam/Mapping_Tutorials/raw/5eaea925a45b0fcbf8f3412496abc6de263dbbb6/mines.zip) _(GER)_
 - [Writing limbo objectives - .objdata file](https://github.com/thewolfteam/Mapping_Tutorials/raw/5eaea925a45b0fcbf8f3412496abc6de263dbbb6/objdata_file.zip) _(GER)_
 - [Prefab generators - tanks, trucks, CPs, and other](https://github.com/thewolfteam/Mapping_Tutorials/raw/5eaea925a45b0fcbf8f3412496abc6de263dbbb6/prefab_generator.zip) _(ENG)_
-- [Moving entities - script_mover, splines - elevators 7 tanks](https://github.com/thewolfteam/Mapping_Tutorials/raw/5eaea925a45b0fcbf8f3412496abc6de263dbbb6/scriptmover.zip) _(ENG, GER)_
+- [Moving entities - script_mover, splines - elevators and tanks](https://github.com/thewolfteam/Mapping_Tutorials/raw/5eaea925a45b0fcbf8f3412496abc6de263dbbb6/scriptmover.zip) _(ENG, GER)_
 
 ***
 
