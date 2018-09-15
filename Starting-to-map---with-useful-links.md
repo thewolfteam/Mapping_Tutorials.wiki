@@ -44,5 +44,4 @@ As you saw in 2Bit tutorials, map rules and overall behaviour is made through "m
   * [CG Textures - famous website for free game textures](https://www.textures.com/)
   * [MaxTextures](http://mb3d.co.uk/mb3d/Bark_and_Tree_Seamless_and_Tileable_High_Res_Textures.html)
   * [Texturer](http://texturer.com/)
-  * [SubstanceShare](https://share.allegorithmic.com/libraries?by_category_type_id=4)
   * [DaveGh textures](http://www.davegh.com/index.php/en/)
